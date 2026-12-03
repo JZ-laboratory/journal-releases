@@ -1,5 +1,59 @@
 [
   {
+    "id": "2026-11-10-v250",
+    "kind": "release",
+    "version": "2.5.0",
+    "title": "Coaching, a Personal section and notifications you can snooze",
+    "body": "Invite a coach to review your trading, keep your private journal and habits apart from the trading ones, and push a reminder to later with one swipe.",
+    "date": "2026-11-10",
+    "level": "info",
+    "cards": [
+      {
+        "title": "Coaching",
+        "body": "Invite your coach with a link from Settings → Trading → Coach. They see your trades, Journal and weeks read-only, comment on them and set your focus for the week. You choose which accounts they see and whether they see money.",
+        "image": "https://raw.githubusercontent.com/JZ-laboratory/journal-releases/main/images/whats-new-2.5.0-coach.webp"
+      },
+      {
+        "title": "Personal section",
+        "body": "A private journal and personal habits now live in their own Personal section, apart from trading. Nothing in it is ever shown to your coach or sent to the AI. Turn it on in Settings → General → Menu sections.",
+        "image": "https://raw.githubusercontent.com/JZ-laboratory/journal-releases/main/images/whats-new-2.5.0-personal.webp"
+      },
+      {
+        "title": "Snooze and swipe notifications",
+        "body": "Under the bell, swipe a notification left to delete it - with Undo - or right to snooze it for an hour, three hours or until tomorrow 8:00. With a mouse, drag it or press the alarm clock.",
+        "image": "https://raw.githubusercontent.com/JZ-laboratory/journal-releases/main/images/whats-new-2.5.0-snooze.webp"
+      }
+    ],
+    "sections": {
+      "new": [
+        "Coach mode: invite a coach with a link (valid 7 days). The coach gets a Coaching page with your trades, screenshots, Journal, weeks, market notes and trading habits - read-only.",
+        "You decide what the coach sees: pick the accounts and hide money. The Personal section and the Notebook are never shared.",
+        "Coach comments on trades, days, weeks and market notes - you see them right there and can reply.",
+        "Focus for the week from your coach, shown at the top of your Week.",
+        "What your coach viewed: a list in Settings → Trading → Coach.",
+        "Personal section: a private journal and personal habits, kept out of trading statistics, the coach view and the AI. Off by default - turn it on in Settings → General.",
+        "Swipe notifications: left to delete (with Undo), right to snooze for 1 hour, 3 hours or until tomorrow 8:00. Works with a mouse too.",
+        "The AI now reads your trade notes and your trading habits - what you ticked and how often.",
+        "Market note and Journal entry buttons right in the Journal header.",
+        "R is calculated from money ÷ risk when it can't be worked out from prices, with a Calculate button next to R.",
+        "Always split screen: open every trade with its reflection side by side (Settings → Trading).",
+        "Change the order of a habit with ▲▼ in its edit window - handy on a phone.",
+        "A Coaching chapter in the Manual."
+      ],
+      "fixed": [
+        "The Journal forgot your Day / Week choice after you jumped to a day from the calendar, habits or search.",
+        "The market note form in the Week could not be closed - it has a Cancel button now.",
+        "Editor menus and hints stayed in Czech in the English app.",
+        "The bottom bar jumped while reading an AI answer on a phone."
+      ],
+      "changed": [
+        "Trade in steps and the Week in phases are now the standard - the beta switch is gone.",
+        "The button under a market note reads Add market note.",
+        "Images in What's new can be opened in full size."
+      ]
+    }
+  },
+  {
     "id": "2026-11-05-v240",
     "kind": "release",
     "version": "2.4.0",
